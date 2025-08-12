@@ -18,7 +18,7 @@ Formatted currency output with 2 decimal places
 calculate_discount(price, discount_percent)
 Calculates the final price after applying a discount if the discount meets the minimum threshold.
 
-**Parameters:****
+**Parameters:**
 
 price (float): Original price of the item
 
